@@ -1,0 +1,54 @@
+# Django Core
+Django==4.2.8
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+
+# Database
+psycopg2-binary==2.9.9
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+
+# Celery for async tasks
+celery==5.3.4
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+redis==5.0.1
+
+# Django Channels for WebSockets
+channels==4.0.0
+channels-redis==4.1.0
+daphne==4.0.0
+
+# Chess libraries
+python-chess==1.999
+
+# HTTP requests for Ollama
+requests==2.31.0
+
+# Environment variables
+python-decouple==3.8
+python-dotenv==1.0.0
+
+# Development tools
+django-debug-toolbar==4.2.0
+ipython==8.18.1
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-cov==4.1.0
+factory-boy==3.3.0
+
+# Code quality
+black==23.12.1
+flake8==6.1.0
+isort==5.13.2
+
+# Documentation
+drf-spectacular==0.27.0
+
+# Utilities
+Pillow==10.1.0
+python-dateutil==2.8.2
+pytz==2023.3
